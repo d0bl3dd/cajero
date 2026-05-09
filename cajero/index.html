@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NeoBank Login</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+</head>
+
+<body class="bg-slate-950 flex items-center justify-center min-h-screen text-white">
+
+<div class="bg-slate-900 p-8 rounded-2xl w-full max-w-md border border-white/10">
+
+<h1 class="text-2xl font-bold mb-6">NeoBank Login</h1>
+
+<input id="cuenta" placeholder="Cuenta"
+class="w-full p-3 mb-3 rounded bg-slate-800 text-white">
+
+<input id="pin" type="password" placeholder="PIN"
+class="w-full p-3 mb-3 rounded bg-slate-800 text-white">
+
+<button id="btnLogin"
+class="w-full bg-blue-600 p-3 rounded font-bold">
+Ingresar
+</button>
+
+<p id="mensaje" class="text-red-400 mt-3 text-center"></p>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
